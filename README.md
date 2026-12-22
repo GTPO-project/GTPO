@@ -73,4 +73,8 @@ Run the following in the installed environment with pytest available. The tests 
 python -m pytest tests/unit_tests/test_gtpo_libero.py tests/unit_tests/test_grpo_ot.py
 ```
 
-Built on [RLinf](https://github.com/RLinf/RLinf), with [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) and [OpenVLA-OFT](https://github.com/moojink/openvla-oft). Source code is distributed under the [Apache 2.0 license](LICENSE).
+Source code is distributed under the [Apache 2.0 license](LICENSE).
+
+## Acknowledgments
+
+We thank the [RLinf](https://github.com/RLinf/RLinf) team and contributors for open-sourcing the distributed reinforcement learning framework we use to collect rollouts and train GTPO. We also thank the [LIBERO](https://github.com/Lifelong-Robot-Learning/LIBERO) and [OpenVLA-OFT](https://github.com/moojink/openvla-oft) teams for sharing their benchmark and policy implementation.
