@@ -1,0 +1,27 @@
+# @package _global_
+
+defaults:
+  - /env/libero_10@env.train
+  - /env/libero_10@env.eval
+  - /model/openvla_oft@actor.model
+  - /training_backend/fsdp@actor.fsdp_config
+  - /gtpo_libero/base
+  - /gtpo_method: grpo
+  - override /hydra/job_logging: stdout
+  - _self_
+
+runner:
+  logger:
+    experiment_name: libero_long_all_${algorithm.adv_type}
+
+env:
+  train:
+    max_episode_steps: 400
+    max_steps_per_rollout_epoch: 400
+  eval:
+    max_episode_steps: 400
+    max_steps_per_rollout_epoch: 400
+
+actor:
+  model:
+    unnorm_key: libero_130_no_noops_trajall

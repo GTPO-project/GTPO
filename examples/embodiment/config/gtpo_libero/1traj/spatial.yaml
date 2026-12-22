@@ -1,0 +1,19 @@
+# @package _global_
+
+defaults:
+  - /env/libero_spatial@env.train
+  - /env/libero_spatial@env.eval
+  - /model/openvla_oft@actor.model
+  - /training_backend/fsdp@actor.fsdp_config
+  - /gtpo_libero/base
+  - /gtpo_method: grpo
+  - override /hydra/job_logging: stdout
+  - _self_
+
+runner:
+  logger:
+    experiment_name: libero_spatial_1traj_${algorithm.adv_type}
+
+actor:
+  model:
+    unnorm_key: libero_spatial_no_noops

@@ -1,0 +1,13 @@
+# @package algorithm
+
+adv_type: grpo_ot
+ot_teacher_strategy: nearest
+ot_distance_fn: cosine
+ot_epsilon: 0.01
+ot_niter: 100
+ot_temperature_schedule: exponential
+ot_temperature_final: 1.0
+ot_mask_k: 30
+ot_temperature_init: 0.05
+# Reference run duration for annealing (configurable in actor updates).
+ot_temperature_schedule_steps: 200
